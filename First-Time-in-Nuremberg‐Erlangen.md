@@ -1,4 +1,4 @@
-This page describes the matters related to your first arrival to karlsruhe.
+This page describes the matters related to your first arrival to Erlangen/Nuremberg.
 
 # Notify in time
 The most important thing is to get in touch with senior Pakistani students at your future university or the city. Some cities have organized Pakistani Students Associations (PSAs) while others may have no such organized group. In any case, you can contact students using the following links:
@@ -25,7 +25,7 @@ Other than Studentenwerk, one can look for a room in a shared apartment (called 
 [wg-gesucht](http://www.wg-gesucht.de/)
 [immobilienscout24](http://www.immobilienscout24.de/)
 
-# City Registerations
+# City Registrations
 This step is called Anmeldung and you will be issued a document called the Meldebescheinigung. If you move to another apartment, you must register at your new residence within two weeks.
 
 Duty to register: In Germany, you are required by law to register your address or any change in your address to the authorities in your town/city of residence. This is important: you may have to pay a fine if you do not do this in time.
@@ -76,9 +76,33 @@ If a doctor prescribes medication, 1 per cent of the cost has to be paid by the 
 
 Every insured person is expected to pay a certain amount towards medication and similar services, up to 2 per cent of the gross annual income:
 
-the standard fee of 10 €
-Additional payment for medication
-Additional payment for hospital care
+* the standard fee of 10 €
+* Additional payment for medication
+* Additional payment for hospital care
+
 If over 2 per cent of the annual gross income has been paid, the patient may apply to the health insurance company for an exemption from further costs. For further information, the individual's health insurance company should be contacted.
 
 Free choice of medical care is guaranteed for insured students. Details of physicians and medical specialists are available from Gelbe Seiten (standard brochure of advertisements).
+
+# Bank Accounts
+You can open a bank account at the bank of your choice. You should ask to open a giro account that comes with an EC-card so that you can benefit from cashless payment. Most banks offer special tariffs for students or even grant students a cost-free service. In some cases, you have got to make an appointment for opening an account.
+
+You need following documents:
+* Passport
+* Student ID
+* Rental agreement
+* Registration letter proving that you registered with the Foreigners Registration Office (if you already have it).
+
+In case you have not yet finalised your registration with the Foreigners Registration Office (Ausländerbehörde) or town, you can show your lease contract in order to prove your address of residence in Germany. It is advisable to open a bank account immediately after your arrival as many regular payments (e.g. rent, health insurance) require a German bank account. In addition, transfers from account to account save the fee for cash pay-ins.
+
+So, find a Deutsche/CommerzBank/Post/Anyother Bank branch near your accommodation or university. Deutsche Bank is the bank having the largest number of branches in Germany and to find one near you shouldn’t be so difficult. To activate your account, you will need your passport and Anmeldung/Meldebescheinigung. You can withdraw cash from your account at the bank but for using ATM, you have to wait till you receive your EC Card by post and its PIN. PIN for online banking and a TAN list for online transactions will also be sent to your postal address within the next few weeks. Some online banks:
+
+* Comdirect: https://www.comdirect.de/
+* Revolut: https://www.revolut.com/
+* Wise: https://wise.com/
+
+# Adjusting to New Environment
+Now you have taken care of all important things. The first few days are usually quite hectic; running around the city for taking care of the above mentioned steps. After completing them, you can relax a little and observe your environment better, make some new friends and get used to your university and surrounding areas. If you made it so far, it’s quite certain you can deal with all this too and then get started with your new study life.
+[buddy-programme](https://www.fau.eu/education/international/from-abroad/welcome-programme-for-international-students/buddy-programme/)
+
+
