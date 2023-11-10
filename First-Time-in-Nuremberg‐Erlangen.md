@@ -1,0 +1,13 @@
+This page describes the matters related to your first arrival to karlsruhe.
+
+# Notify in time
+The most important thing is to get in touch with senior Pakistani students at your future university or the city. Some cities have organized Pakistani Students Associations (PSAs) while others may have no such organized group. In any case, you can contact students using the following links:
+[Facebook](https://www.facebook.com/psa.erlangen.nurnberg/)
+
+The key to understand here is that the seniors are helping you voluntarily and are not paid to do so. So be respectful and grateful in your conversations. Also, everyone here is quite busy. Try to figure out some things on your own rather than asking seniors for every small step. This might annoy some people and they might stop responding! The important information you can get from seniors is about accommodation and city/uni specific information. In some cities, PSAs arrange airport pickup and temporary accommodation for new students. But you have to coordinate in time.
+
+# Arrival to Airport (Frankfurt/Nuremberg)
+Although everything is marked clearly in Germany, it can still be confusing for new students to understand the transportation system here if they have never seen a well-developed one before. If some senior student agrees to pick you up from the airport and drop you at your accommodation, that can help you a lot. If this isn’t possible, then you have to find your own way.
+Each city has its own transportation network. For example, a student is coming to Karlsruhe, he/she can search for “public transport Karlsruhe” and one of the first links in the results is: [VGN](https://www.vgn.de/)
+
+Similarly, websites for other cities’ transportation companies can be found. From these websites, you can plan your route by entering origin and destination and also check for ticket prices, network maps etc. Depending on the city, there will be an underground (U) or suburban (S) train or tram (Tram) or bus (Bus) connection from the airport towards the city centre. The symbols in brackets are what you should look out for at the airport. Somewhere nearby, you will also find ticket machines. Keep some cash with you. In most cities, tickets need to be validated/stamped before entering the platform for trains or inside buses and trams. If you don’t understand something or are unable to find something/someplace, ask people around you. Many people (especially young ones) do understand some English and even if they don’t, they try to help out. There are also information centres at airports marked with a small “i” symbol. If you need to travel to some other city, then you will have to use Deutsche Bahn. Use their website: [DB](https://www.bahn.com/en)
