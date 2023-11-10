@@ -105,4 +105,8 @@ So, find a Deutsche/CommerzBank/Post/Anyother Bank branch near your accommodatio
 Now you have taken care of all important things. The first few days are usually quite hectic; running around the city for taking care of the above mentioned steps. After completing them, you can relax a little and observe your environment better, make some new friends and get used to your university and surrounding areas. If you made it so far, it’s quite certain you can deal with all this too and then get started with your new study life.
 [buddy-programme](https://www.fau.eu/education/international/from-abroad/welcome-programme-for-international-students/buddy-programme/)
 
+# International Office and Student Groups
+All universities have a student office or international office to help out students. If you have any problems regarding the above procedures or other matters, contact them. Some student groups also arrange for groups to do the above activities guided by a tutor. Make yourself aware of these possibilities and benefit yourself from them.
+[Fau welcome-programme](https://www.fau.eu/education/international/from-abroad/welcome-programme-for-international-students/orientation-courses-for-international-students/)
 
+_This guide has been written keeping in view new Pakistani students in Germany. The information contained in the document is based on the personal experiences, enggsajjad (Psa-Karlsruhe) and observations of the authors. It may not apply exactly to your case and is subject to change. It is the responsibility of the student to check recent information and act accordingly._
