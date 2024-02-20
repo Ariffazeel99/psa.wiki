@@ -1,6 +1,6 @@
 # Pakistan Embassy, Germany
 
-_Last updated by Fazeel on [Insert Latest Update Date]_
+_Last updated by Fazeel on [20.02.2024]_
 
 ## Services Offered
 
